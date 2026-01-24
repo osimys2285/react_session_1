@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    width: 1920px;
+    height: 1080px;
+    display: flex;
+    background-image: url(./imgs/mika-JQUrgUn_pr4-unsplash\ 1.jpg);
+}
+
+.header-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1920px;
+    height: 144px;
+}
+
+.logo {
+    width: 175px;
+    margin: 100px;
+}
+
+.TalkTime {
+    border: 2px #114455 solid;
+    color: #114455;
+    width: 181px;
+    height: 56px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 2.5px;
+    margin: 100px;
+}
+
+button {
+    border: none;
+    background-color: transparent;
+    font-size: 20px;
+    font-family: Gilroy;
+    color: #114455;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.about-us {
+    display: flex;
+    position: relative;
+    left: 550px;
+    border: none;
+    background-color: transparent;
+    font-size: 20px;
+    font-family: Gilroy;
+    color: #114455;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.about-us:hover {
+   text-shadow: rgba(0, 0, 0, 0.5) 2.5px 2.5px 1px;
+   color: #1a7492;
+}
+
+
+
+
+
+
+
+/*-----FONTS---------------------------------------------*/
+
+@font-face {
+    font-family: Gilroy;
+    src: url(fonts/Gilroy/Gilroy-ExtraBold.otf);
+}
+
+@font-face {
+    font-family: Work Sans;
+    src: url(fonts/Work_Sans/WorkSans.ttf);
+}

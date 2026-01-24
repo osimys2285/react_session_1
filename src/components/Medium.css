@@ -1,0 +1,67 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.MainSec {
+    height: 1489px;
+    width: 1920px;
+}
+
+.div {
+    width: 1060px;
+    height: 150px;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    margin: 50px 100.5px;
+}
+
+h1 {
+    width: 734px;
+    height: 200px;
+    font-family: Gilroy;
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #1F1F1F;
+}
+
+p {
+    font-family: work sans;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 44px;
+    letter-spacing: 0%;
+    color: rgba(31, 31, 31, 0.7);
+}
+
+.back {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 75px 100.5px;
+    width: 1720px;
+    height: 967px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                      url('../assets/imgs/picture.png');
+}
+
+.back img {
+    width: 150px; /* Нормальный размер иконок */
+    height: auto;
+    cursor: pointer;
+}
+
+/*-----FONTS---------------------------------------------*/
+
+@font-face {
+    font-family: Gilroy;
+    src: url(fonts/Gilroy/Gilroy-ExtraBold.otf);
+}
+
+@font-face {
+    font-family: Work Sans;
+    src: url(fonts/Work_Sans/WorkSans.ttf);
+}

@@ -1,0 +1,46 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /* Чтобы паддинги не раздували блоки */
+}
+
+.footer {
+    width: 1920px; /* Занимает всю ширину экрана */
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap; /* Чтобы на мобилках элементы переносились */
+    padding: 20px;
+}
+
+.p {
+    /* Убираем жесткую ширину 900px */
+    font-family: 'Work Sans', sans-serif;
+}
+
+.Links {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Расстояние между иконками */
+}
+
+.Links img {
+    width: 40px; /* Нормальный размер иконок */
+    height: auto;
+    cursor: pointer;
+}
+
+/* Опечатка в импорте: проверьте, что в JS написано linkedIn, а не likedIn */
+
+/*-----FONTS---------------------------------------------*/
+
+@font-face {
+    font-family: Gilroy;
+    src: url(fonts/Gilroy/Gilroy-ExtraBold.otf);
+}
+
+@font-face {
+    font-family: Work Sans;
+    src: url(fonts/Work_Sans/WorkSans.ttf);
+}

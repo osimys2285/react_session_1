@@ -1,6 +1,6 @@
 import "./Middle.css";
 // Вы импортировали файл и назвали его myImage
-import myImage from "../assets/svg/Play Btn.svg";
+import imageUrl from "../assets/imgs/Slider slides.jpg";
 
 function Middle() {
   return (
@@ -17,7 +17,14 @@ function Middle() {
 
         <main>
           <div className="counters">
-            
+            <div className="slider-viewport">
+              <div className="slider-track">
+                {/* Первая копия изображения */}
+                <img src={imageUrl} alt="slider" className="slider-img" />
+                {/* Вторая копия изображения для бесшовности */}
+                <img src={imageUrl} alt="slider" className="slider-img" />
+              </div>
+            </div>
           </div>
         </main>
       </section>

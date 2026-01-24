@@ -1,4 +1,7 @@
 import "./App.css";
+import logo from './assets/svg/logo.svg'
+import arr_wht from './assets/svg/arrow_white.svg'
+import arr_grn from './assets/svg/arrow_green.svg'
 
 
 function App() {
@@ -7,11 +10,11 @@ function App() {
       <header className="header">
         <section className="sect-one">
           <div className="header-div">
-            <img className="logo" src="./assets/svg/logo.jpg" alt="" />
+            <img className="logo" src={logo} alt="" />
             <button className="about-us">About Us</button>
             <div className="TalkTime">
               <button>Let's Talk</button>
-              <img className="arrow-first" src="./assets/svg/logo.jpg" alt="" />
+              <img className="arrow-first" src={arr_grn} alt="" />
             </div>
           </div>
         </section>
@@ -26,7 +29,7 @@ function App() {
 
             <div className="TalkTime-two">
               <button id="button">Let's Talk</button>
-              <img className="arrow-first" src="./assets/svg/logo.jpg" alt="" />
+              <img className="arrow-first" src={arr_wht} alt="" />
             </div>
           </div>
         </section>

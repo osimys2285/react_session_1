@@ -3,6 +3,10 @@
     padding: 0;
 }
 
+.arrow-first {
+    width: 35px;
+}
+
 .header {
     width: 1920px;
     height: 1080px;

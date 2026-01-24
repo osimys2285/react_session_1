@@ -1,42 +1,41 @@
 * {
-    padding: 0;
-    margin: 0;
+  padding: 0;
+  margin: 0;
 }
 
 .MainSec {
-    height: 1468px;
-    width: 1920px;
-    
+  height: 1468px;
+  width: 1920px;
 }
 
 .div {
-    width: 1060px;
-    height: 150px;
-    display: flex;
-    align-items: flex-start;
-    flex-direction: column;
-    margin: 150px 100.5px 0px;
+  width: 1060px;
+  height: 150px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  margin: 150px 100.5px 0px;
 }
 
 h1 {
-    width: 734px;
-    height: 200px;
-    font-family: Gilroy;
-    font-weight: 400;
-    font-size: 80px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    color: #1F1F1F;
+  width: 734px;
+  height: 200px;
+  font-family: Gilroy;
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1f1f1f;
 }
 
 p {
-    font-family: work sans;
-    font-weight: 400;
-    font-size: 28px;
-    line-height: 44px;
-    letter-spacing: 0%;
-    color: rgba(31, 31, 31, 0.7);
-    margin: 50px 5px 0px;
+  font-family: work sans;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 44px;
+  letter-spacing: 0%;
+  color: rgba(31, 31, 31, 0.7);
+  margin: 50px 5px 0px;
 }
 
 img {
@@ -45,15 +44,47 @@ img {
   margin: 0px;
 }
 
+.slider-viewport {
+  width: 100%;
+  overflow: hidden; /* Скрываем то, что выходит за границы */
+  background: #000;
+  display: flex;
+  position: relative;
+  top: 500px;
+  transform: scale(1.8);
+}
+
+.slider-track {
+  display: flex;
+  width: 200%; /* Контейнер в два раза шире, так как там 2 фото */
+  animation: scroll-left 20s linear infinite;
+}
+
+.slider-img {
+  width: 100vw; /* Фото растягивается на всю ширину экрана */
+  height: auto;
+  object-fit: cover;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Сдвигаем ровно на 50% (на длину одного фото), 
+       после чего цикл начнется заново незаметно */
+    transform: translateX(-50%);
+  }
+}
 
 /*-----FONTS---------------------------------------------*/
 
 @font-face {
-    font-family: Gilroy;
-    src: url(fonts/Gilroy/Gilroy-ExtraBold.otf);
+  font-family: Gilroy;
+  src: url(fonts/Gilroy/Gilroy-ExtraBold.otf);
 }
 
 @font-face {
-    font-family: Work Sans;
-    src: url(fonts/Work_Sans/WorkSans.ttf);
+  font-family: Work Sans;
+  src: url(fonts/Work_Sans/WorkSans.ttf);
 }
